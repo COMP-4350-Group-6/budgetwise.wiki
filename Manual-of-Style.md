@@ -1,7 +1,7 @@
 # The Manual of Style
 
 
-# React front-end
+# Next.js front-end
 
 
 ##  How to Create a New Page
