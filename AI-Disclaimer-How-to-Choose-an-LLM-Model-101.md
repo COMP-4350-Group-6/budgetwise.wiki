@@ -2,6 +2,8 @@
 
 **Use the smallest model that gets the job done.** Your wallet (and API rate limits) will thank you.
 
+Also, do **NOT** touch my system instructions/structured output parsing under ANY circumstance. It will break the entire feature.
+
 ## The Three Bears Principle
 
 ### Small Models: "Just Right" for Simple Tasks
