@@ -103,7 +103,7 @@ When in doubt, divide by 4 ¯\_(ツ)_/¯
 - **100-200 tokens**: Category names, short classifications
 - **500-1000 tokens**: Structured extraction, moderate complexity
 - **2000+ tokens**: Analysis, summaries, complex reasoning
-- **10000+ tokens**: You're either processing novels or should reconsider your approach
+- **10000+ tokens**: You're either processing novels or should reconsider your approach (don't do this unless you have deep pockets or really know what you're doing)
 
 ## Pro Tips
 
