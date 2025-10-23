@@ -68,14 +68,17 @@ Is it a simple pattern/classification task?
         └─ No → Try small, upgrade if accuracy <95%
 ```
 
-## The Math Nobody Wants to Do (But Should)
+## The Math Nobody Wants to Do
 
-**Total Monthly Cost = (Cost per Call) × (Calls per Month)**
+**Total Monthly Cost = (Avg. Cost per Call) × (Calls per Month)**
 
 Small model: $0.0002 × 1000 calls = $0.20/month
 Large model: $0.05 × 1000 calls = $50/month
 
-That's the difference between coffee money and actual money.
+How do you calculate average cost? Use math. We know the price per million tokens, and we can also roughly estimate how many tokens we use -- - OpenAI - tiktoken
+- Anthropic - roughly pi (3.14 characters = 1 token) -- based on my industry experience
+
+When in doubt, divide by 4 ¯\_(ツ)_/¯
 
 ## Common Mistakes
 
@@ -115,7 +118,7 @@ That's the difference between coffee money and actual money.
 🚩 Using large model for <100 token tasks
 🚩 Synchronous large model calls in UI interactions
 🚩 Not monitoring cost/usage
-🚩 "Just use GPT-4 for everything" (no)
+🚩 "Just use GPT-5/big model for everything" (no)
 🚩 No fallback strategy when API fails
 
 ## BudgetWise Examples
