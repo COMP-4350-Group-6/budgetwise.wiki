@@ -44,10 +44,12 @@
 - Creative tasks (writing, analysis)
 - Low frequency (<100 calls/month)
 - You're genuinely stuck and need the smart one
+- In our case: when an invoice is REALLY bad. Like I am talking about 50 line items, various tax breaks, etc. 
+- Or, when screwing up has a big price (legal, financial, HR etc.)
 
 **Examples:**
-- `anthropic/claude-sonnet-4.5` - The one you're talking to right now
-- `openai/gpt-4-turbo` - Expensive but knows things
+- `anthropic/claude-sonnet-4.5` - Best balance
+- `openai/gpt-5` with `reasoning_effort = high` - Expensive but knows things but slow 
 
 **Real-world:** Budget financial advisor
 - Input: 6 months of spending data + financial goals
