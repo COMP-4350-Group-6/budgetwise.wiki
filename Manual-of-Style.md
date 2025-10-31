@@ -1,8 +1,6 @@
 # The Manual of Style
 
-
 # Next.js front-end
-
 
 ##  How to Create a New Page
 
@@ -13,7 +11,7 @@ Next.js uses a **file-based routing system** — each folder in `/app/` that con
 
 ---
 
-##  TL;DR
+**TL;DR**
 
 1. Create a new folder under `src/app/`, for example:  
    `src/app/dashboard/reports/`
@@ -21,11 +19,8 @@ Next.js uses a **file-based routing system** — each folder in `/app/` that con
 3. Export a default React component from that file.  
 4. (Optional) Add a navigation link in `src/app/dashboard/layout.tsx`.
 
----
 
-##  Example
-
-### 1️Create the Page
+### 1️. Create the Page
 
 ```tsx
 // src/app/dashboard/reports/page.tsx
@@ -39,9 +34,8 @@ export default function ReportsPage() {
 }
 ```
 
----
 
-### 2️ Route Registration
+### 2️. Route Registration
 
 You **do not** need to manually register routes like in Vite.  
 Next.js automatically maps folders to URLs.
@@ -52,9 +46,8 @@ The above file will be available at:
 /dashboard/reports
 ```
 
----
 
-### 3️ Add a Nav Link (Optional)
+### 3️. Add a Nav Link (Optional)
 
 To make the new page accessible via the sidebar or top navbar, add a link inside:  
 `src/app/dashboard/layout.tsx`
@@ -66,9 +59,8 @@ To make the new page accessible via the sidebar or top navbar, add a link inside
 
 This ensures navigation works just like Home, Transactions, Budget, and Insights.
 
----
 
-##  Conventions
+## Conventions
 
 - **One route folder per page** under `src/app/`
   - Example: `src/app/dashboard/budget/page.tsx`
@@ -84,9 +76,8 @@ This ensures navigation works just like Home, Transactions, Budget, and Insights
 - **Testing (coming soon):**  
   - Create `*.test.tsx` files beside components or pages
 
----
 
-##  Running Locally
+## Running Locally
 
 ```bash
 cd budgetwise/src/web-app-react
@@ -97,11 +88,11 @@ pnpm dev
 Then open the app in your browser:  
 👉 [http://localhost:3000/login](http://localhost:3000/login)
 
----
+
 
 ##  Example Folder Overview
 
-```
+```txt
 src/app/
   (public)/
     login/
@@ -117,5 +108,8 @@ src/app/
   page.tsx
 ```
 
----
+# Using GitHub
+
+
+
 
